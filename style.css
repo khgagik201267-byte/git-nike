@@ -1,0 +1,154 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+img {
+    width: 100%;
+}
+
+body {
+    font-family: Montserrat, sans-serif;
+}
+
+.container {
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    padding: 12px;
+}
+
+.head {
+    display: flex;
+    align-items: center;
+    gap: 36px;
+}
+
+.head a {
+    text-decoration: none;
+}
+
+.jump {
+    text-decoration: none;
+    margin-right: 149px;
+    font-weight: 700;
+}
+
+.jump h1 {
+    color: tomato;
+    font-size: 54px;
+}
+
+.Alen {
+    font-size: 54px;
+    font-weight: 700;
+    color: turquoise;
+}
+
+.Alen2 {
+    color: #000000;
+    font-weight: 400;
+    font-size: 24px;
+    letter-spacing: 5%;
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 320px;
+    margin-left: 187px;
+    border: 1px solid #00000033;
+    border-radius: 30px;
+    padding: 14px 17px 11px 28px;
+}
+
+.search input {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-family: Montserrat, sans-serif;
+    color: black;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.search button {
+    background-color: white;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+}
+
+section {
+    display: flex;
+    align-items: center;
+    margin-top: 67px;
+}
+
+.gr1 {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 18px;
+}
+
+.gr1 h2 {
+    max-width: 555px;
+    font-size: 123px;
+    font-weight: 700;
+    letter-spacing: 5%;
+}
+
+.Air {
+    color: orange;
+}
+
+.gr1 p {
+    font-size: 20px;
+    letter-spacing: 5%;
+    font-weight: 400;
+    max-width: 526px;
+}
+
+.button button {
+    background-color: #FB5014;
+    font-family: Montserrat, sans-serif;
+    font-size: 32px;
+    font-weight: 500;
+    letter-spacing: 5%;
+    color: white;
+    box-shadow: 0px 5px 7px #FB501440;
+    border: none;
+    border-radius: 30px;
+    padding: 16px 75px;
+    cursor: pointer;
+}
+
+.gr2 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 54px;
+    margin-left: 9px;
+}
+
+.gr2 a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 120px;
+    height: 120px;
+    border: 1px solid #00000033;
+    border-radius: 50%;
+}
+
+.gr2 a img {
+    height: auto;
+    object-fit: contain;
+}
